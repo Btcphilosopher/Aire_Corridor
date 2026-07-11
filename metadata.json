@@ -1,0 +1,6 @@
+{
+  "name": "Aire Corridor",
+  "description": "A responsive proposal webpage and interactive pricing calculator for Aire Corridor Canal Freight, a sustainable bulk freight network in Yorkshire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
